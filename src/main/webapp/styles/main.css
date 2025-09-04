@@ -1,0 +1,118 @@
+/* The styles for the elements */
+body { 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 85%;
+    margin-left: 2em;
+    margin-right: 2em;
+    width: 400px;
+    background: #f7f7fa;
+}
+/* ...existing code... */
+body { 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 85%;
+    margin-left: 2em;
+    margin-right: 2em;
+    width: 400px;
+    background: #f7f7fa;
+    margin: 0 auto; /* căn giữa ngang */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* căn giữa nội dung */
+    min-height: 100vh;
+    justify-content: center; /* căn giữa dọc */
+}
+/* ...existing code... */
+
+h1 {     
+    font-size: 160%;
+    color: rgb(195, 14, 158);
+    text-align: center;
+    margin-bottom: .5em;    
+    letter-spacing: 1px;
+}
+
+h2 {     
+    font-size: 130%;
+    color: rgb(0, 128, 75);
+    margin-bottom: .5em;    
+    letter-spacing: 0.5px;
+}
+label {
+    float: left;
+    width: 7em;
+    margin-bottom: 0.5em;
+    padding-top: .3em;
+    font-weight: bold;
+    color: #333;
+}
+input[type="text"], input[type="email"] {  /* An attribute selector */
+    width: 15em;
+    margin-left: 0.5em;    
+    margin-bottom: 0.5em;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    padding: 0.3em;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+input[type="text"]:focus, input[type="email"]:focus {
+    border-color: rgb(195, 14, 158);
+    outline: none;
+}
+span {
+    margin-left: 0.5em;    
+    margin-bottom: 0.5em;    
+}
+br {
+    clear: both;
+}
+
+/* The styles for the classes */
+.pad_top {
+    padding-top: 0.25em;
+}
+.margin_left {
+    margin-left: 0.5em;
+}
+
+/* The styles for a table */
+table {
+    border: 1px solid #ccc;
+    border-collapse: collapse;   
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+th, td {
+    border: 1px solid #eee;
+    text-align: left;
+    padding: .5em;
+}
+th {
+    background: #f0eafc;
+    color: rgb(195, 14, 158);
+}
+tr:hover {
+    background: #f9f6ff;
+}
+.right {
+    text-align: right;
+}
+
+/* Button styles (nếu có nút submit) */
+input[type="submit"], button {
+    background: rgb(195, 14, 158);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5em 1.2em;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 0.5em;
+    transition: background 0.2s;
+}
+input[type="submit"]:hover, button:hover {
+    background: rgb(91, 207, 7);
+}
